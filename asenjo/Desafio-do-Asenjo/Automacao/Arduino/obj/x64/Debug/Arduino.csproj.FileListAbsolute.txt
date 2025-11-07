@@ -1,0 +1,11 @@
+C:\Users\Danilo\Documents\asenjo\Desafio-do-Asenjo\Automacao\Arduino\bin\x64\Debug\Arduino.exe.config
+C:\Users\Danilo\Documents\asenjo\Desafio-do-Asenjo\Automacao\Arduino\bin\x64\Debug\Arduino.exe
+C:\Users\Danilo\Documents\asenjo\Desafio-do-Asenjo\Automacao\Arduino\bin\x64\Debug\Arduino.pdb
+C:\Users\Danilo\Documents\asenjo\Desafio-do-Asenjo\Automacao\Arduino\obj\x64\Debug\Arduino.csproj.AssemblyReference.cache
+C:\Users\Danilo\Documents\asenjo\Desafio-do-Asenjo\Automacao\Arduino\obj\x64\Debug\Arduino.ArduinoIHM.resources
+C:\Users\Danilo\Documents\asenjo\Desafio-do-Asenjo\Automacao\Arduino\obj\x64\Debug\Arduino.Properties.Resources.resources
+C:\Users\Danilo\Documents\asenjo\Desafio-do-Asenjo\Automacao\Arduino\obj\x64\Debug\Arduino.csproj.GenerateResource.cache
+C:\Users\Danilo\Documents\asenjo\Desafio-do-Asenjo\Automacao\Arduino\obj\x64\Debug\Arduino.csproj.CoreCompileInputs.cache
+C:\Users\Danilo\Documents\asenjo\Desafio-do-Asenjo\Automacao\Arduino\obj\x64\Debug\Arduino.exe
+C:\Users\Danilo\Documents\asenjo\Desafio-do-Asenjo\Automacao\Arduino\obj\x64\Debug\Arduino.pdb
+C:\Users\Danilo\Documents\asenjo\Desafio-do-Asenjo\Automacao\Arduino\obj\x64\Debug\Arduino.exe.config

@@ -1,0 +1,104 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Danilo\\Documents\\asenjo\\Desafio-do-Asenjo\\Automacao\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B5662C7D-BC86-4D28-AE51-166DDFC36435}|Arduino\\Arduino.csproj|C:\\Users\\Danilo\\Documents\\asenjo\\Desafio-do-Asenjo\\Automacao\\arduino\\arduinobll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5662C7D-BC86-4D28-AE51-166DDFC36435}|Arduino\\Arduino.csproj|solutionrelative:arduino\\arduinobll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5662C7D-BC86-4D28-AE51-166DDFC36435}|Arduino\\Arduino.csproj|C:\\Users\\Danilo\\Documents\\asenjo\\Desafio-do-Asenjo\\Automacao\\arduino\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5662C7D-BC86-4D28-AE51-166DDFC36435}|Arduino\\Arduino.csproj|solutionrelative:arduino\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5662C7D-BC86-4D28-AE51-166DDFC36435}|Arduino\\Arduino.csproj|c:\\users\\danilo\\documents\\asenjo\\desafio-do-asenjo\\automacao\\arduino\\arduinoihm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5662C7D-BC86-4D28-AE51-166DDFC36435}|Arduino\\Arduino.csproj|solutionrelative:arduino\\arduinoihm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5662C7D-BC86-4D28-AE51-166DDFC36435}|Arduino\\Arduino.csproj|C:\\Users\\Danilo\\Documents\\asenjo\\Desafio-do-Asenjo\\Automacao\\arduino\\arduinoihm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B5662C7D-BC86-4D28-AE51-166DDFC36435}|Arduino\\Arduino.csproj|solutionrelative:arduino\\arduinoihm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5662C7D-BC86-4D28-AE51-166DDFC36435}|Arduino\\Arduino.csproj|C:\\Users\\Danilo\\Documents\\asenjo\\Desafio-do-Asenjo\\Automacao\\arduino\\arduinodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5662C7D-BC86-4D28-AE51-166DDFC36435}|Arduino\\Arduino.csproj|solutionrelative:arduino\\arduinodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ArduinoDAL.cs",
+              "DocumentMoniker": "C:\\Users\\Danilo\\Documents\\asenjo\\Desafio-do-Asenjo\\Automacao\\Arduino\\ArduinoDAL.cs",
+              "RelativeDocumentMoniker": "Arduino\\ArduinoDAL.cs",
+              "ToolTip": "C:\\Users\\Danilo\\Documents\\asenjo\\Desafio-do-Asenjo\\Automacao\\Arduino\\ArduinoDAL.cs",
+              "RelativeToolTip": "Arduino\\ArduinoDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T12:12:40.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Danilo\\Documents\\asenjo\\Desafio-do-Asenjo\\Automacao\\Arduino\\Program.cs",
+              "RelativeDocumentMoniker": "Arduino\\Program.cs",
+              "ToolTip": "C:\\Users\\Danilo\\Documents\\asenjo\\Desafio-do-Asenjo\\Automacao\\Arduino\\Program.cs",
+              "RelativeToolTip": "Arduino\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T12:12:38.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ArduinoBLL.cs",
+              "DocumentMoniker": "C:\\Users\\Danilo\\Documents\\asenjo\\Desafio-do-Asenjo\\Automacao\\Arduino\\ArduinoBLL.cs",
+              "RelativeDocumentMoniker": "Arduino\\ArduinoBLL.cs",
+              "ToolTip": "C:\\Users\\Danilo\\Documents\\asenjo\\Desafio-do-Asenjo\\Automacao\\Arduino\\ArduinoBLL.cs",
+              "RelativeToolTip": "Arduino\\ArduinoBLL.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAQwGcAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T23:17:11.787Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ArduinoIHM.cs",
+              "DocumentMoniker": "C:\\Users\\Danilo\\Documents\\asenjo\\Desafio-do-Asenjo\\Automacao\\Arduino\\ArduinoIHM.cs",
+              "RelativeDocumentMoniker": "Arduino\\ArduinoIHM.cs",
+              "ToolTip": "C:\\Users\\Danilo\\Documents\\asenjo\\Desafio-do-Asenjo\\Automacao\\Arduino\\ArduinoIHM.cs",
+              "RelativeToolTip": "Arduino\\ArduinoIHM.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAIwBUAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T19:45:10.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ArduinoIHM.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Danilo\\Documents\\asenjo\\Desafio-do-Asenjo\\Automacao\\Arduino\\ArduinoIHM.cs",
+              "RelativeDocumentMoniker": "Arduino\\ArduinoIHM.cs",
+              "ToolTip": "C:\\Users\\Danilo\\Documents\\asenjo\\Desafio-do-Asenjo\\Automacao\\Arduino\\ArduinoIHM.cs [Design]",
+              "RelativeToolTip": "Arduino\\ArduinoIHM.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T19:43:16.719Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
